@@ -38,7 +38,7 @@ const sections = ['collect', 'not', 'why', 'recipients', 'transfers', 'retention
         <p>{t('privacy.who.body')}</p>
         <address class="light-card">
           {company.name}<br />
-          {t('company.cvr')} {company.cvr}<br />
+          {t('company.cvr')} <a href={company.cvrUrl} target="_blank" rel="noopener">{company.cvr}</a><br />
           {company.street}<br />
           {company.city}, {t('company.country')}<br />
           <a href={`mailto:${company.email}`}>{company.email}</a>
