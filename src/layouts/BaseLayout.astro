@@ -149,6 +149,7 @@ const organization = {
   sameAs: [
     'https://github.com/Yet-another-solution',
     `https://datacvr.virk.dk/enhed/virksomhed/${company.cvr}`,
+    company.cvrUrl,
   ],
 };
 
@@ -342,7 +343,7 @@ const navItems = [
       </div>
       <div class="footer-bottom">
         <p class="footer-legal">
-          &copy; {new Date().getFullYear()} {company.name} &middot; {t('company.cvr')} {company.cvr} &middot;
+          &copy; {new Date().getFullYear()} {company.name} &middot; {t('company.cvr')} <a href={company.cvrUrl} target="_blank" rel="noopener">{company.cvr}</a> &middot;
           {company.street}, {company.city}, {t('company.country')} &middot;
           <a href={`mailto:${company.email}`}>{company.email}</a>
         </p>

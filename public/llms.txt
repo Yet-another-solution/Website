@@ -1,6 +1,6 @@
 # Y-A-S
 
-> Y-A-S ApS (Yet Another Solution, CVR 45856186) is a software studio at Bådebrogade 1, 6700 Esbjerg, Denmark. It builds custom web applications in C# and Blazor, and organises hackathons and community events. It maintains the open-source Community.Blazor.MapLibre library (over 23,000 NuGet downloads as of November 2026) and organised Hack Esbjerg 2026 (19–20 March 2026: 100+ participants, 13 projects, 6 prize categories). Contact: contact@y-a-s.net.
+> Y-A-S ApS (Yet Another Solution, CVR [45856186](https://firmaradar.dk/company/45856186)) is a software studio at Bådebrogade 1, 6700 Esbjerg, Denmark. It builds custom web applications in C# and Blazor, and organises hackathons and community events. It maintains the open-source Community.Blazor.MapLibre library (over 23,000 NuGet downloads as of November 2026) and organised Hack Esbjerg 2026 (19–20 March 2026: 100+ participants, 13 projects, 6 prize categories). Contact: contact@y-a-s.net.
 
 The site is in English, with a Slovak version under /sk/.
 

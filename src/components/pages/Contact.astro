@@ -45,7 +45,7 @@ const t = useTranslations(lang);
           <p class="eyebrow eyebrow--green">{t('contact.company')}</p>
           <address class="company-card">
             <span class="company-card-name">{company.name}</span>
-            <span>{t('company.cvr')} {company.cvr}</span>
+            <span>{t('company.cvr')} <a href={company.cvrUrl} target="_blank" rel="noopener">{company.cvr}</a></span>
             <span>{company.street}</span>
             <span>{company.city}, {t('company.country')}</span>
           </address>

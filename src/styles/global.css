@@ -1042,6 +1042,8 @@ a.chip:focus-visible {
     color: rgba(255, 255, 255, 0.65);
 }
 
+.company-card a { color: inherit; }
+
 .company-card-name {
     margin-bottom: 12px;
     font-family: 'Rubik Mono One', monospace;
